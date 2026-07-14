@@ -1,7 +1,7 @@
 # Agri Co-op Network – Proof of Concept
 
 **Project Type:** Networking Design & Planning  
-**Course:** [Module Name, e.g., Networking and Cloud Computing]  
+**Course:** Networking and Cloud Computing  
 **Team Size:** 3
 
 ## Overview

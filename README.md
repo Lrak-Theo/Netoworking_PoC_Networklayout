@@ -2,7 +2,7 @@
 
 **Project Type:** Networking Design & Planning  
 **Course:** [Module Name, e.g., Networking and Cloud Computing]  
-**Team Size:** [X members]
+**Team Size:** 3
 
 ## Overview
 Designed a proof-of-concept network layout and plan for a large agricultural co-operative, covering LAN topology, IP addressing, hardware selection, and scalability considerations. Delivered a comprehensive 35-page report and two detailed LAN diagrams.

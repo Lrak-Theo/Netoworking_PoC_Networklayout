@@ -8,7 +8,7 @@
 Designed a proof-of-concept network layout and plan for a large agricultural co-operative, covering LAN topology, IP addressing, hardware selection, and scalability considerations. Delivered a comprehensive 35-page report and two detailed LAN diagrams.
 
 ## Key Deliverables
-- **Network Diagrams:** Two LAN topology diagrams covering core and distribution layers
+- **Network Diagrams:** Topology diagrams, IP addressing schemes, and network floor plan covering core and distribution layers
 - **Design Report:** 35-page document covering requirements analysis, hardware specification, IP addressing scheme, security considerations, and future expansion planning
 
 ## Diagrams
